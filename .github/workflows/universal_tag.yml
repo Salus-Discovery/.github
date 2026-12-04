@@ -1,3 +1,10 @@
+# NOTE FOR AI AGENTS & MAINTAINERS:
+# This reusable workflow ONLY creates/pushes a Git tag (vX.Y.Z or vX.Y.Z-branch.N);
+# it does NOT modify package metadata files.
+# For R packages (where `remotes::install_github()` reads `Version:` from `DESCRIPTION`),
+# use the caller template in `workflow-templates/auto-tag-r-package.yml`, which adds a
+# `sync-description` job after `auto-tag` to update `DESCRIPTION` and move the tag onto
+# that commit with `[skip ci]`.
 name: Universal Semantic Tagger
 
 on:

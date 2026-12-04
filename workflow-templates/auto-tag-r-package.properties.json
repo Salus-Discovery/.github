@@ -1,0 +1,6 @@
+{
+  "name": "Auto Tag R Package (with DESCRIPTION sync)",
+  "description": "Calls Salus-Discovery universal_tag.yml and syncs R package DESCRIPTION Version to the Git tag.",
+  "iconName": "octicon tag",
+  "categories": ["Automation"]
+}
